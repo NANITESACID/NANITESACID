@@ -18,4 +18,4 @@
 
 <p align="center"> <a href="https://toyhou.se/RemaerDayArc">art by RemaerDayArc</a> </p>
 <p align="center"> oh yeah whisper me if u want a toyhouse invite code i have too many i need em gooooone i dont bite </p>
-<p align="center"> <img src="https://files.catbox.moe/7yqxz2.gif" width="300"></p>
+<p align="center"> <img src="https://file.garden/Zdo7L-gxzVCR--Zn/new.gif" width="400"></p>
